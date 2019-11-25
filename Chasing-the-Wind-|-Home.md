@@ -15,22 +15,18 @@ Preamble-Project, Cannabis Cognizance, Cannabusiness Logistics, Cannabinoid to R
 ***
 > __Our mission__ is to leverage the Cannabis Cause and everything it stands for with the sustainable business model millennial's are mastering, the push for renewable resources, and the health and wellness movement with the funding opportunities our government is offering through grant funding; while fully utilizing the open learning, open source resources that will aid in bridging skills gaps; to deliver transparent, cloud architecture, digital solutions; serving  alternative answers (like hemp health and as means to meet on common ground) to the people who need them most and who are the most often left out, shut out, and altogether forgotten about, the socioeconomic and disadvantaged minorities who more often than not were placed in that status because ineffective, and unjust drug wars.  
 ***
-## Marketing Strategy
-
+## Marketing Strategy  
 > Starting in the HQ home state as a Georgia Grassroot, Homegrown, Organic, Community Campaign. 
-***
-- Establishing a model and building a blueprint that is capable of scale capable on a continental level. 
-
-- Our focus is FDA compliant marketing. 
-
-- Renewable, mundane packaging.
----
-> Deceptive medical marketing practices similar to what helped author the opioid crisis and honored by medical advertising with halls of fame, have swiftly moved in and taken hold of most of the cannabidiol and cannabis brands; we aim to serve as a reminder to the market what the cannabis campaign originally stood for; an alternate answer to current toxic American Healthcare and their irresponsible, greed-driven prescribing practices. 
----
-Our cornerstone and core competencies are best-in-class business practices, Total Quality Management principles, kaizen leadership, focusing on developing a lean and efficient supply-chain network to deliver the best and most affordable product possible to our partners and customers. 
+***  
+- Establishing a model and building a blueprint that is able of scale on a continental level.  
+- Our focus is FDA compliant marketing.  
+- Renewable, mundane packaging.  
+---  
+> Deceptive medical marketing practices similar to what helped author the opioid crisis and honored by medical advertising with halls of fame, have swiftly moved in and taken hold of most of the cannabidiol and cannabis brands; we aim to serve as a reminder to the market what the cannabis campaign originally stood for; an alternate answer to current toxic American Healthcare and their irresponsible, greed-driven prescribing practices.  
+---  
+Our cornerstone and core competencies are best-in-class business practices, Total Quality Management principles, kaizen leadership, focusing on developing a lean and efficient supply-chain network to deliver the best and most affordable product possible to our partners and customers.   
 --
-## OBJECTIVES:
----
+## OBJECTIVES  
 > _The wiki aims to break all this down one by one and offer a comprehensive purview for a complete idea of our management mindset._
 ----
 - Improve cannabis and hemp industry image through measurable works.
@@ -51,7 +47,7 @@ Our cornerstone and core competencies are best-in-class business practices, Tota
 
 - The consensus has been that market recession is inevitable and economic indicators justify the theory.
 ***
-> _We believe that if we can develop a model that can be implemented and instituted on a national scale, taking on our North America's biggest problems (opioid crisis, recidivism rates, digital skills gap), while fully leveraging the two biggest market opportunities on earth (cannabis hyper growth plus the high demand for skilled IT professionals), that the world's greatest economy and our northerly neighbor can continue prospering without recessionary stagnation._
+> __We believe__ that if we can develop a model that can be implemented and instituted on a national scale, taking on our North America's biggest problems (opioid crisis, recidivism rates, digital skills gap), while fully leveraging the two biggest market opportunities on earth (cannabis hyper growth plus the high demand for skilled IT professionals), that the world's greatest economy and our northerly neighbor can continue prospering without recessionary stagnation.
 ***
 ## GREAT LEAP FORWARD
 ***
@@ -70,13 +66,13 @@ Our cornerstone and core competencies are best-in-class business practices, Tota
 > We are Chasing the Wind with reckless abandon and coming up with more than mere profits under the sun.
 ***
 ## CALL TO ACTION
-***
-We're ready to partner and welcome your support! Donations can be sent via Paypal™ to oudcollective@gmail.com if compelled to assist. We are in the process of determining the best and most transparent business finance / brokerage solution and will update as determinations are established.
+
+> We're ready to partner and welcome your support! Donations can be sent via Paypal™ to oudcollective@gmail.com if compelled to assist. We are in the process of determining the best and most transparent business finance / brokerage solution and will update as determinations are established.  
 ***
 ## EXIT STRATEGY
-***
+
 A 7 year Levitical exit plan.
-***
+***  
 ## Content Strategy
 1. Begin building a comprehensive database with COA's from all the players. 
     - Decipher and serve up the truth (dilution is not the solution). 
