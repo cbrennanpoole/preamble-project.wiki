@@ -13,7 +13,7 @@ Preamble-Project, Cannabis Cognizance, Cannabusiness Logistics, Cannabinoid to R
 >
 > Phone: (470) 327-2626  
 ***
->__ Our mission__ is to leverage the Cannabis Cause and everything it stands for with the sustainable business model millennial's are mastering, the push for renewable resources, and the health and wellness movement with the funding opportunities our government is offering through grant funding; while fully utilizing the open learning, open source resources that will aid in bridging skills gaps; to deliver transparent, cloud architecture, digital solutions; serving  alternative answers (like hemp health and as means to meet on common ground) to the people who need them most and who are the most often left out, shut out, and altogether forgotten about, the socioeconomic and disadvantaged minorities who more often than not were placed in that status because ineffective, and unjust drug wars.  
+> __Our mission__ is to leverage the Cannabis Cause and everything it stands for with the sustainable business model millennial's are mastering, the push for renewable resources, and the health and wellness movement with the funding opportunities our government is offering through grant funding; while fully utilizing the open learning, open source resources that will aid in bridging skills gaps; to deliver transparent, cloud architecture, digital solutions; serving  alternative answers (like hemp health and as means to meet on common ground) to the people who need them most and who are the most often left out, shut out, and altogether forgotten about, the socioeconomic and disadvantaged minorities who more often than not were placed in that status because ineffective, and unjust drug wars.  
 ***
 ## Marketing Strategy
 
