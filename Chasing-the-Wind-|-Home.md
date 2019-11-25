@@ -3,20 +3,20 @@
 > Chasing the Wind is an ethical and sustainable whole plant hemp e-commerce business (offering ancillary services with a dynamic mindset capable of efficient pivots) with future plans of full vertical integration aiming at black market reduction by delivering digital solutions to our nation's jails, prisons, detention centers, and creating opportunity for the formerly incarcerated starting at first day out. 
 ***
 ## Also Known As 
----
+
 Preamble-Project, Cannabis Cognizance, Cannabusiness Logistics, Cannabinoid to Recovery, OUD Collective, Kanebas Kagnazens, Accessibility Assistants, 
 ---
-### Legal Name
----
+### Legal Name  
 **Chasing the Wind, LLC**
+
+> [Contact Email](mailto:chief@chasingthewindllc.com)  
+>
+> Phone: (470) 327-2626  
 ***
-### [Contact Email](mailto:chief@chasingthewindllc.com)
-### Phone: (470) 327-2626
-***
-> Our mission is to leverage the Cannabis Cause and everything it stands for with the sustainable business model millennial's are mastering, the push for renewable resources, and the health and wellness movement with the funding opportunities our government is offering through grant funding; while fully utilizing the open learning, open source resources that will aid in bridging skills gaps; to deliver transparent, cloud architecture, digital solutions; serving  alternative answers (like hemp health and as means to meet on common ground) to the people who need them most and who are the most often left out, shut out, and altogether forgotten about, the socioeconomic and disadvantaged minorities who more often than not were placed in that status because ineffective, and unjust drug wars. 
+>__ Our mission__ is to leverage the Cannabis Cause and everything it stands for with the sustainable business model millennial's are mastering, the push for renewable resources, and the health and wellness movement with the funding opportunities our government is offering through grant funding; while fully utilizing the open learning, open source resources that will aid in bridging skills gaps; to deliver transparent, cloud architecture, digital solutions; serving  alternative answers (like hemp health and as means to meet on common ground) to the people who need them most and who are the most often left out, shut out, and altogether forgotten about, the socioeconomic and disadvantaged minorities who more often than not were placed in that status because ineffective, and unjust drug wars.  
 ***
 ## Marketing Strategy
-***
+
 > Starting in the HQ home state as a Georgia Grassroot, Homegrown, Organic, Community Campaign. 
 ***
 - Establishing a model and building a blueprint that is capable of scale capable on a continental level. 
